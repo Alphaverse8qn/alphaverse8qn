@@ -7,7 +7,8 @@ _Love for Innovation (Intelligence | Humanity)_
 
 ---
 
-## ALPHAVERSE  Cortesy of _8qn LAB_
+## ALPHAVERSE  Courtesy of 
+- _8qn LAB_
 
 ```text
 //////////////////////////////////////////////
@@ -21,7 +22,7 @@ _Love for Innovation (Intelligence | Humanity)_
 //////////////////////////////////////////////
 ```
 ---
-_Loading..._
+- _Loading..._
 
 ---
 
