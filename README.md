@@ -1,3 +1,24 @@
-### Love for Innovation (Intelligence , Design , Humanity)
+_Love for Innovation (Intelligence | Humanity)_
+---
 
-## AlphAVERSE  Cortesy of _8qn LAB_
+|8QN   | ![logo](https://avatars.githubusercontent.com/u/213443134?v=4&size=64) |
+|---------------------------------------|----------------------------------------|
+
+
+## ALPHAVERSE  Cortesy of _8qn LAB_
+
+```text
+//////////////////////////////////////////////
+//                                            //
+//   ___   ___  _   _   _        _    ____    //
+//  ( _ ) / _ \| \ | | | |      / \  | __ )   //
+//  / _ \| | | |  \| | | |     / _ \ |  _ \   //
+// | (_) | |_| | |\  | | |___ / ___ \| |_) |  //
+//  \___/ \__\_\_| \_| |_____/_/   \_\____/   //
+//                                            //
+//////////////////////////////////////////////
+```
+---
+_Loading..._
+
+|Title   
